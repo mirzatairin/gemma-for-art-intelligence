@@ -263,7 +263,7 @@ button svg path { fill: currentColor !important; }
 # ==============================================================================
 theme = gr.Theme.from_hub("hmb/wii")
 
-with gr.Blocks(title="Gemma 4 Art Intelligence", theme=theme, css=css) as demo:
+with gr.Blocks(title="Gemma 4 Art Intelligence") as demo:
     gr.Markdown("# 🎨 Gemma 4 Art Intelligence\n### An interactive tool for searching, analyzing, and exploring art")
     selected_art_idx = gr.State(None)
 
@@ -291,7 +291,6 @@ with gr.Blocks(title="Gemma 4 Art Intelligence", theme=theme, css=css) as demo:
                     gr.Markdown("### 🏛️ Talk Art with the Museum Guide")
                     gr.ChatInterface(
                         fn=art_chatbot_response,
-                        type="messages",
                         examples=[
                             "Where can I find more artworks like Van Gogh's Almond Blossom?",
                             "What is the story behind Bangladeshi Nokshi Katha?",
@@ -337,4 +336,4 @@ with gr.Blocks(title="Gemma 4 Art Intelligence", theme=theme, css=css) as demo:
 # WEB APPLICATION INITIALIZATION ENGINE
 # ==============================================================================
 if __name__ == "__main__":
-    demo.queue().launch()
+    demo.queue().launch(theme=theme, css=css)
