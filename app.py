@@ -32,7 +32,7 @@ GALLERY = [
     {
         "title": "Lady Lilith",
         "artist": "Dante Gabriel Rossetti & Henry Treffry Dunn",
-        "local_path": os.path.join(DATASET_BASE_PATH, \"lady_lilith.jpg\"),
+        "local_path": os.path.join(DATASET_BASE_PATH, "lady_lilith.jpg"),
         "source": "The Metropolitan Museum of Art (CC0)"
     },
     {
@@ -49,7 +49,7 @@ GALLERY = [
     },
     {
         "title": "Wheat Field with Cypresses",
-        "artist": "Vincent van Gogh",\n        "local_path": os.path.join(DATASET_BASE_PATH, "wheat_field.jpg"),
+        "artist": "Vincent van Gogh", "local_path": os.path.join(DATASET_BASE_PATH, "wheat_field.jpg"),
         "source": "The Metropolitan Museum of Art (CC0)"
     },
     {
