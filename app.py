@@ -19,7 +19,7 @@ if not HF_TOKEN:
     print("WARNING: HF_TOKEN env variable not found. Serverless API calls might be rate-limited.")
 
 # Initialize the free serverless client targeting Gemma 4
-client = InferenceClient("google/gemma-4-26b-a4b-it", token=HF_TOKEN)
+client = InferenceClient("google/gemma-4-31B-it", token=HF_TOKEN)
 
 # ==============================================================================
 # ENVIRONMENT DATA PATH CONFIGURATIONS
