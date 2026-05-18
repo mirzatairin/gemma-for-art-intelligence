@@ -24,8 +24,8 @@ client = InferenceClient("google/gemma-4-31B-it", token=HF_TOKEN)
 # ==============================================================================
 # ENVIRONMENT DATA PATH CONFIGURATIONS
 # ==============================================================================
-# On Hugging Face, your images will live in the root or a local subfolder asset directory 
-# instead of /kaggle/input/datasets/...
+# On Hugging Face, images will live in the root or a local subfolder asset directory 
+
 DATASET_BASE_PATH = "assets" 
 
 GALLERY = [
