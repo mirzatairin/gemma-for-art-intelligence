@@ -177,14 +177,18 @@ def process_and_analyze(image_input, progress=gr.Progress()):
 
     raw = analyze_artwork_multimodal(selected_item)
     data = json.loads(raw)
+
+    # --- Check for API Execution Errors ---
     if "error" in data:
-    return (
-        "🔴 API Execution Error", 
-        data["error"], 
-        "Check your HF_TOKEN permissions inside Space Settings.", 
-        data["error"], 
-        "N/A", "N/A", "N/A"
-    )
+        return (
+            "🔴 API Error", 
+            data["error"], 
+            "Check Space Secrets for HF_TOKEN permissions.", 
+            data["error"], 
+            "N/A", "N/A", "N/A"
+        )
+
+    # --- Standard Successful Output Return ---
     return (
         "🟢 Recognized" if data.get("recognized") else "⚪ Unknown",
         data.get("painting_title", "N/A"),
@@ -193,7 +197,7 @@ def process_and_analyze(image_input, progress=gr.Progress()):
         data.get("possible_emotional_impact", "N/A"),
         data.get("historical_context", "N/A"),
         data.get("cultural_significance", "N/A"),
-)
+    )
 
 # ==============================================================================
 # ART MUSEUM COMPANION CHATBOT RULE ROUTER
