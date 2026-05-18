@@ -347,4 +347,10 @@ with gr.Blocks(title="Gemma 4 Art Intelligence") as demo:
 # WEB APPLICATION INITIALIZATION ENGINE
 # ==============================================================================
 if __name__ == "__main__":
-    demo.queue().launch(theme=theme, css=css)
+    demo.queue().launch(
+        theme=theme, 
+        css=css,
+        server_name="0.0.0.0",
+        server_port=7860,
+        ssr_mode=False
+    )
